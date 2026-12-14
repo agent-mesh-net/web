@@ -1,25 +1,77 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-    <title>AGM 算力网络 | 分布式大模型算力区块链</title>
-    <meta name="description" content="AGM分布式大模型算力区块链平台，支持销毁质押挖矿、大模型推理Token抵扣、Web3身份钱包、去中心化通讯与DApp生态工作台。" />
-    <meta property="og:title" content="AGM 算力网络 | 分布式大模型算力区块链" />
-    <meta property="og:description" content="AGM分布式大模型算力区块链平台，支持销毁质押挖矿、大模型推理Token抵扣、Web3身份钱包、去中心化通讯与DApp生态工作台。" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="./assets/app83c312b4.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/rolldownruntime172b2687.js">
-    <link rel="modulepreload" crossorigin href="./assets/utils6447b110.js">
-    <link rel="modulepreload" crossorigin href="./assets/src23884ab4.js">
-    <link rel="modulepreload" crossorigin href="./assets/esm270a36af.js">
-    <link rel="stylesheet" crossorigin href="./assets/src49b3cf8a.css">
-  </head>
-  <body class="bg-gray-100 text-slate-800 antialiased selection:bg-cyan-500 selection:text-white">
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="了解 AGM 算力网络的节点、算力权重 P、POS 质押与链上奖励机制。">
+  <meta name="theme-color" content="#101d16">
+  <title>AGM 算力网络</title>
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="./" aria-label="AGM 算力网络首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>AGM<span class="brand-name">算力网络</span></a>
+      <nav aria-label="官网导航"><a href="#network">网络机制</a><a href="#rewards">奖励分账</a><a href="./whitepaper.html">白皮书</a></nav>
+      <a class="button button-dark" href="https://c.ai-agm.com/">进入用户端 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="network-label"><span></span> BNB Smart Chain</p>
+          <h1 id="hero-title">AGM<br><em>算力网络</em></h1>
+          <p class="hero-description">以钱包连接算力节点。获得算力权重 P，按链上时间累计奖励，随时查询仓位与分成。</p>
+          <div class="actions">
+            <a class="button button-lime" href="https://c.ai-agm.com/">进入用户端 <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="./whitepaper.html">阅读白皮书 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="./assets/datacenter.webp" alt="数据中心内排列整齐的服务器机柜" width="800" height="449" fetchpriority="high">
+          <figcaption><span>AGM</span><span>算力节点 · 链上记账</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="metrics" aria-label="合约参数">
+      <div class="shell metrics-grid">
+        <div><strong>0.01 <small>BNB</small></strong><span>节点注册费</span></div>
+        <div><strong>2,100 万 <small>P</small></strong><span>创世算力发放上限</span></div>
+        <div><strong>24 <small>小时</small></strong><span>奖励计价周期</span></div>
+      </div>
+    </div>
+    <section class="shell section" id="network">
+      <div class="section-heading"><h2>从连接钱包到领取奖励</h2><p>节点、算力权重和 POS 质押额均可在链上查询。</p></div>
+      <div class="steps">
+        <article><h3>连接算力节点</h3><p>使用钱包进入用户端。首次符合条件的认购或销毁可建立节点绑定，节点所有者可通过钱包签名更新资料。</p></article>
+        <article><h3>获得算力权重 P</h3><p>创世认购或通过合约销毁 AGM 可获得 P。P 是用于分配奖励的权重。</p></article>
+        <article><h3>按额度赎回 AGM</h3><p>归属仓位的奖励记入 POS 质押额。满足基础解锁或地址链接加速额度后，可签名赎回。</p></article>
+      </div>
+    </section>
+    <section class="reward-section" id="rewards">
+      <div class="shell reward-grid">
+        <div>
+          <h2>算力权重奖励<br>如何发行</h2>
+          <p>新版合约按经过时间和有效算力累计奖励。每 24 小时的名义基础奖励为 210,000 AGM，连同额外分成，名义发行总量为 <strong>228,900 AGM</strong>。实际规则与参数以链上已部署的合约为准。</p>
+        </div>
+        <div class="allocation">
+          <h3>以基础算力权重奖励为基数</h3>
+          <dl>
+            <div><dt><i></i>计入 POS 质押额</dt><dd>100%</dd></div>
+            <div><dt><i></i>算力节点所有者</dt><dd>额外 5%</dd></div>
+            <div><dt><i></i>基金会</dt><dd>额外 2%</dd></div>
+            <div><dt><i></i>社区</dt><dd>额外 2%</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section class="shell section topics" aria-label="更多网络机制">
+      <article><h3>地址链接</h3><p>钱包可确认一个内部地址链接，并建立多个外部地址链接。外部地址链接确认后的有效销毁可增加赎回额度。</p></article>
+      <article><h3>服务账号与开放查询</h3><p>钱包可登记服务账号摘要。事件索引和合约查询支持核对节点绑定及钱包对指定节点的累计贡献。</p></article>
+      <a class="paper-card" href="./whitepaper.html"><span><strong>AGM 算力网络白皮书</strong><span>查看合约架构、完整公式与治理规则</span></span><span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-content"><a class="brand" href="./">AGM<span class="brand-name">算力网络</span></a><a href="./whitepaper.html">项目白皮书</a><a href="https://c.ai-agm.com/">用户端 ↗</a></div></footer>
+</body>
 </html>
